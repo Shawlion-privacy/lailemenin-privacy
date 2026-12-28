@@ -169,20 +169,23 @@ footer a{padding-block:10px;text-decoration:none}
 <p>JSON、CSV 和 PDF 文件在本机生成。PDF 报告含经期日期和统计，不含备注和亲密记录。症状和心情统计默认不包含在 PDF 中，你可以自行选择加入。由你决定是否分享，以及发送给哪个应用或联系人。分享前请检查文件中的健康信息和备注。接收方会按其自身方式保管文件。</p>
 </section>
 <section id="zh-ads" tabindex="-1"><h2><span aria-hidden="true">03</span>广告与购买</h2>
-<p><strong>普通广告默认关闭。</strong> 1.8 版会在首次使用或升级后尚未选择时询问你的意愿。选择会保存在本机。你可以随时在「我的」→「广告与隐私」更改设置。开启后，启动进入首页时可能出现可立即关闭的广告卡，「今天」「记录」（日历）和「我的」底部可能显示横幅。关闭后，广告卡和横幅会移除，应用会停止请求新的普通广告。</p>
+<p><strong>普通广告默认关闭。</strong> 1.8 版会在首次使用或升级后尚未选择时询问你的意愿。选择会保存在本机。你可以在「我的」→「广告与隐私」更改普通广告设置。开启后，启动进入首页时可能出现可立即关闭的广告卡，「今天」「记录」（日历）和「我的」底部可能显示横幅。关闭后，广告卡和横幅会移除，应用会停止请求新的普通广告。</p>
 <p><strong>激励视频每次都需单独同意。</strong> 无论普通广告开关处于什么状态，你都可以主动选择观看。单次同意只适用于本次视频，不会改变普通广告设置。完整观看一条视频并收到奖励后，应用会在本机解锁你选择的一项内容。</p>
 <ul>
 <li>选择「高级统计」或「PDF 报告」，所选功能可使用 24 小时。两项功能分别计时。</li>
 <li>选择一款限定主题，该主题会在本机长期解锁。删除应用或更换设备后，视频奖励可能丢失。</li>
 </ul>
-<p>只有你同意普通广告或某次激励视频后，应用才会启动 Unity Ads SDK。应用只请求非个性化广告，不申请访问广告标识符（IDFA）。已启动的广告组件可能运行至应用完全退出。若普通广告保持关闭，下次启动后只有你再次同意观看激励视频，应用才会启动该组件。</p>
-<p>为投放广告、衡量效果、结算和防范欺诈，Unity 及其关联公司可能通过网络处理以下信息。部分处理可能在你所在国家或地区以外进行。</p>
+<p><strong>同意展示广告不会授权跨 App 或网站跟踪。</strong> 应用不请求 Apple 的 App 跟踪透明度（ATT）授权，也不申请访问广告标识符（IDFA）。应用会告知 Unity 关闭个性化广告，只请求非个性化广告。广告可能根据广告位、设备型号、语言和大致地区等信息匹配。应用不会向 Unity 发送健康记录，也不会用这些记录选择广告。</p>
+<p>只有你同意普通广告或某次激励视频后，应用才会启动 Unity Ads SDK。即使视频已经结束、你已关闭普通广告或完成买断，已启动的组件仍可能运行至应用完全退出。下次打开应用时，如果已核实买断权益有效，应用不会启动广告组件。其他用户若保持普通广告关闭，只有再次同意观看某条视频才会启动该组件。</p>
+<p>为投放广告、衡量效果、结算、防范欺诈和处理举报，Unity 及其关联公司可能通过网络处理以下信息。部分处理可能在你所在国家或地区以外进行。</p>
 <ul>
 <li>IP 地址及据此推断的大致地区。</li>
 <li>用户、设备、应用和安装标识，以及设备型号、系统版本、语言、屏幕信息和网络类型。</li>
 <li>应用启动及使用情况、广告展示、点击、视频观看和加载耗时等互动及性能数据。</li>
-<li>SDK 可读取的本应用内购买或交易记录（如有）。详见 <a href="https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey" rel="noreferrer">Unity Ads 数据披露说明</a>。</li>
+<li>SDK 能读取的本应用内交易记录，可能包括你启用广告之前的购买历史。Apple 处理付款，应用不会向 Unity 提供银行卡号。</li>
+<li>如果你通过 Unity 广告内的举报功能提交反馈，Unity 可能处理你提供的内容及相关广告信息。请勿附上健康记录。</li>
 </ul>
+<p>详见 <a href="https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey" rel="noreferrer">Unity Ads 数据披露说明</a>。</p>
 <p><strong>App Store 买断。</strong> 这是一项可恢复的非消耗型应用内购买。一次购买即可去除广告，解锁四款限定主题、高级统计和 PDF 报告，无需订阅。Apple 处理付款与购买记录。应用在本机通过 StoreKit 核验商品和交易状态，用于开通、恢复或在退款或购买撤销后调整权益。应用不会获取你的银行卡号。请参阅 <a href="https://www.apple.com/legal/privacy/data/zh-cn/app-store/" rel="noreferrer">App Store 与隐私</a>。</p>
 <p>用购买时的 Apple 账户可以恢复有效的买断权益。恢复购买不会恢复健康记录或视频奖励。已单独获得的视频奖励不受普通广告开关影响。</p>
 </section>
@@ -234,20 +237,23 @@ footer a{padding-block:10px;text-decoration:none}
 <p>JingQi creates JSON, CSV and PDF files on your device. PDF reports include period dates and statistics. They exclude notes and intimate activity. Symptom and mood statistics are included only if you select them. You decide whether to share a file and choose the recipient or app. Check for sensitive information and notes before sharing. Recipients control the copies they receive.</p>
 </section>
 <section id="en-ads" tabindex="-1"><h2><span aria-hidden="true">02</span>Ads and purchases</h2>
-<p><strong>Regular ads are off by default.</strong> Version 1.8 asks you to choose on first use or after an update if you haven’t chosen yet. The app saves your choice on this device. You can change it anytime in <strong>Me › Ads &amp; Privacy</strong>. If enabled, a dismissible ad card may appear when the home screen opens at launch. Banners may appear at the bottom of Today, Records (calendar) and Me. Turning regular ads off removes the card and banners and stops new requests for regular ads.</p>
+<p><strong>Regular ads are off by default.</strong> Version 1.8 asks you to choose on first use or after an update if you haven’t chosen yet. The app saves your choice on this device. You can change your regular ad setting in <strong>Me › Ads &amp; Privacy</strong>. If enabled, a dismissible ad card may appear when the home screen opens at launch. Banners may appear at the bottom of Today, Records (calendar) and Me. Turning regular ads off removes the card and banners and stops new requests for regular ads.</p>
 <p><strong>Each rewarded video requires separate consent.</strong> You can choose to watch one even when regular ads are off. Your consent applies to that video alone and leaves your regular ad setting unchanged. After you watch a full video and the app receives the reward, it unlocks one item on this device.</p>
 <ul>
 <li>Choose Advanced stats or PDF reports for 24 hours of access to the selected feature. Each has its own timer.</li>
 <li>Choose one exclusive theme to keep it unlocked on this device without a time limit. Video rewards may be lost if you delete the app or change devices.</li>
 </ul>
-<p>JingQi starts the Unity Ads SDK only after you agree to regular ads or a specific rewarded video. It requests only non-personalized ads and never asks for access to the advertising identifier (IDFA). Once started, the SDK may keep running until the app fully quits. If regular ads stay off, the SDK will start in a future session only if you consent to another video.</p>
-<p>To serve and measure ads, handle billing and prevent fraud, Unity and its affiliates may process the following data over the network, including outside your country or region.</p>
+<p><strong>Agreeing to see ads does not authorize tracking across other companies’ apps or websites.</strong> JingQi does not request Apple’s App Tracking Transparency (ATT) permission or access to the advertising identifier (IDFA). JingQi sends Unity an opt-out signal for personalized ads and requests only non-personalized ads. Unity may match ads to the ad placement, device model, language and approximate region. JingQi does not send health records to Unity or use them to select ads.</p>
+<p>JingQi starts the Unity Ads SDK only after you agree to regular ads or a specific rewarded video. The SDK may keep running until the app fully quits, even after the video ends, you turn off regular ads or you purchase lifetime access. On the next launch, JingQi keeps the SDK off if it verifies that your lifetime access is active. Otherwise, if regular ads stay off, the SDK starts only if you agree to another video.</p>
+<p>To serve and measure ads, handle billing, prevent fraud and respond to reports, Unity and its affiliates may process the following data over the network, including outside your country or region.</p>
 <ul>
 <li>IP address and the approximate region inferred from it.</li>
 <li>User, device, app and installation identifiers, device model, operating system, language, screen information and network type.</li>
 <li>App launches and usage, ad impressions, taps, video views and performance data such as loading times.</li>
-<li>Purchase or transaction records from this app, if available to the SDK. See <a href="https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey" rel="noreferrer">Unity Ads data disclosures</a>.</li>
+<li>In-app transactions available to the SDK, which may include purchases made in JingQi before you enabled ads. Apple handles payments. JingQi does not send card numbers to Unity.</li>
+<li>If you report an ad using Unity’s in-ad controls, Unity may process your feedback and details of the reported ad. Please leave out health records.</li>
 </ul>
+<p>See <a href="https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey" rel="noreferrer">Unity Ads data disclosures</a>.</p>
 <p><strong>One-time App Store purchase.</strong> Lifetime access is a restorable, non-consumable in-app purchase. It removes ads and unlocks all four exclusive themes, advanced statistics and PDF reports without a subscription. Apple processes payment and maintains purchase records. JingQi uses StoreKit on this device to verify the product and transaction status, grant or restore access, and handle refunds or revocations. The app does not receive your card number. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/" rel="noreferrer">App Store &amp; Privacy</a>.</p>
 <p>Use the Apple Account that made the purchase to restore valid paid access. Restoring purchases cannot recover health records or video rewards. Turning regular ads off leaves earned rewards intact.</p>
 </section>
